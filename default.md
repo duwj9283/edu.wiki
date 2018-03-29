@@ -1,3 +1,4 @@
+```bash
 server {
 	listen 80 default_server;
 	listen [::]:80 default_server;
@@ -33,3 +34,4 @@ server {
 		alias /home/debian/www/upload/;
 	}
 }
+```
